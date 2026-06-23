@@ -56,7 +56,7 @@ I'm a backend engineer who turns complex business logic into **clean, maintainab
   <a href="https://t.me/Direwait">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
-  <a href="mailto:your.boreyko1901@mail.ru">
+  <a href="mailto:boreyko1901@mail.ru">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/nb-direwait">
